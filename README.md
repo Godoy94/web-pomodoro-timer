@@ -1,6 +1,8 @@
 # Pomodoro 🍅
 
-[![CI](https://github.com/Godoy94/pomodoro-timer/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/pomodoro-timer/actions/workflows/ci.yml)
+![Timer Pomodoro na versão Angular, com o ciclo de foco, resumo do dia e configurações](docs/screenshot.png)
+
+[![CI](https://github.com/Godoy94/web-pomodoro-timer/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/web-pomodoro-timer/actions/workflows/ci.yml)
 
 Timer de foco no estilo Pomodoro, feito **duas vezes**: uma em **Angular** e outra em **React**, com as mesmas funcionalidades e o mesmo visual. Eu uso a técnica para estudar, então quis um timer do meu jeito e aproveitei para praticar lógica de tempo testável.
 
@@ -30,7 +32,7 @@ Como as funções recebem o "agora" por parâmetro, dá para testar um foco inte
 
 ## Como rodar
 
-Precisa do [Node.js](https://nodejs.org/) 22 ou 24 (o CI usa o 24).
+Precisa do [Node.js](https://nodejs.org/) 22 ou 24 (o CI roda no Node 22).
 
 ### Angular
 
@@ -38,6 +40,7 @@ Precisa do [Node.js](https://nodejs.org/) 22 ou 24 (o CI usa o 24).
 cd angular
 npm install
 npm start        # http://localhost:4200
+npm run lint     # roda o lint com oxlint
 npm test         # roda os testes uma vez
 npm run build    # gera dist/angular/browser
 ```
@@ -56,7 +59,7 @@ npm run build    # gera dist/
 ## Estrutura
 
 ```
-pomodoro-timer/
+web-pomodoro-timer/
 ├── angular/src/app/
 │   ├── app.ts / app.html          # tela principal
 │   ├── components/                # timer-dial, history-panel, settings-form, notification-button
